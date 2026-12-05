@@ -24,5 +24,5 @@
 4. Återkoppling + nytt försök: fel 1 ger ledtråd utan stjärnförlust, fel 2 visar rätt svar med puls.
 5. Ingen inloggning, ingen reklam, inga länkar ut, inga uppgifter om barn.
 6. Korrekt fakta: 78 % kväve, 21 % syre, ~1 % argon/övrigt; förbränning ger koldioxid + vatten; rost kräver syre och vatten; fotosyntes tar koldioxid och ger syre. `verify.cjs` mot handskrivet facit.
-7. Ljud: 54 mp3 (sv-SE-Sofie), `grep -c speechSynthesis` = 0.
+7. Ljud: 54 mp3 (Malin, ElevenLabs), `grep -c speechSynthesis` = 0.
 8. Kottens hörn tomt i start, spel och slut, tre storlekar.
